@@ -114,6 +114,8 @@
     D.energyChokepoints.citation24,
     D.energyChokepoints.citation25,
     D.energyChokepoints.citation26,
+    D.energyChokepoints.citation27,
+    D.energyChokepoints.citation28,
   ].filter(Boolean);
   const energyCite = $('energyCite');
   if (energyCite && energySources.length) {
@@ -155,6 +157,7 @@
       D.governance.citation16, D.governance.citation17, D.governance.citation18,
       D.governance.citation19, D.governance.citation20, D.governance.citation21,
       D.governance.citation22, D.governance.citation23, D.governance.citation24,
+      D.governance.citation25, D.governance.citation26,
     ].filter(Boolean);
     governanceCite.innerHTML = 'Sources: ' + governanceSources.map(citeLink).join(' · ');
   }

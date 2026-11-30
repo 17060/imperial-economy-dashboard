@@ -15,7 +15,7 @@
     meta: {
       callsign: 'BURNING SUN',
       cell: 'Coordinated Resistance · Sector 001',
-      transmission: 'Counter-briefing · current to 23 November 2026',
+      transmission: 'Counter-briefing · current to 30 November 2026',
       morale: 56,
       moraleTier: 'CAUTIOUS HOLD',
     },
@@ -54,8 +54,8 @@
         score: 12,
         imperial: 100,
         blurb:
-          'EIA (19 Nov) reports Q3 oil flows through the three main Middle East chokepoints rose 19%, with Bab el-Mandeb down; Reuters (23 Nov) reports Hormuz flows slowed to about 9.5 mb/d over 10 days through 19 Nov from 12.2 mb/d in October as attacks continued. ' +
-          'Routes remain pressured, not closed; scores remain Rebel Resistance 12 / Imperial Control 100.',
+          'UKMTO (27 Nov) verified ten incidents in seven days, seven in Hormuz, while warning its tally may omit unverified or incomplete reports. Reuters (27 Nov) distinguishes a Saudi-reported Jazan refinery strike from separate Houthi claims about Ras Tanura. ' +
+          'Chokepoints remain pressured, not closed; scores remain Rebel Resistance 12 / Imperial Control 100.',
         mech: [
           'Rooftop solar + behind-the-meter storage erode single-point dependence',
           'Community microgrids and regional renewables blunt pipeline coercion',
@@ -68,7 +68,7 @@
         score: 26,
         imperial: 89,
         blurb:
-          'The IMF’s 23 Nov U.S. Article IV flags persistent deficits, rising debt, and shorter maturities; S&P (19 Nov) describes elevated sovereign yields and heavy issuance. ' +
+          'The Bank of England (26 Nov) and ECB (27 Nov) report multi-decade yield highs in some markets and refinancing vulnerability, while describing broad functioning as orderly. Latest market observations are through 18 Nov and 10 Nov. ' +
           'No distinct new distress event or broad repricing step-change is established; resilience remains 26 / Imperial Control 89.',
         mech: [
           'G20 Common Framework + IMF/Paris Club preserve sovereign optionality',
@@ -79,11 +79,11 @@
       {
         id: 'governance',
         name: 'Governance',
-        score: 69,
-        imperial: 79,
+        score: 71,
+        imperial: 81,
         blurb:
-          'Reuters (18 Nov) reports Ethiopian and Eritrean forces massing near Badme. ACLED reports EDF forces retook the town and moved toward Tigray, plus an unattributed 19 Nov drone strike; its 20 Nov troop-movement update reported no active fighting. This is escalation risk, not confirmed renewed war. Reuters (19–23 Nov) also reports Bangladesh protest violence amid a political-return standoff. ' +
-          'Imperial Control rises 78 → 79 and Rebel Resistance 68 → 69 on a cautious directional reading of fragmented governance.',
+          'ACLED (25–26 Nov) reports renewed clashes and control shifts around Badme / Gual Gemhalo in North-Western Tigray. Its Bangladesh update records 40 Awami League demonstrations and 140+ riots through 23 Nov, with November political-party violence at its highest level since August 2024. These are localized escalation and fragmentation signals, not settled national outcomes. ' +
+          'Imperial Control rises 79 → 81 and Rebel Resistance 69 → 71 on a cautious directional reading.',
         mech: [
           'Federalism diffuses compliance burdens across thousands of subnational units',
           'Independent judiciaries, free press, civil society maintain legitimacy alternatives',
@@ -97,7 +97,7 @@
         score: 40,
         imperial: 100,
         blurb:
-          'FinCEN’s MEXC measure takes effect 10 Dec. The SEC’s 19 Nov complaint alleges eight entities used fake crypto platforms to defraud investors of more than $37M; the allegations are unadjudicated and are not a new sanctions or stablecoin action. ' +
+          'The CFTC’s 23 Nov advisory is nonbinding staff guidance on registered derivatives entities’ treatment of certain crypto assets as financial resources; SEC staff’s 24 Nov Molecule AG no-action letter is fact-specific. FinCEN’s MEXC measure takes effect 10 Dec. ' +
           'Imperial Control remains at 100 and Rebel Resistance at 40 because no broad weekly change in self-custody/P2P capacity is established.',
         mech: [
           'Hardware self-custody + multisig reduce custodial seizure surface',
@@ -112,8 +112,8 @@
         score: 23,
         imperial: 94,
         blurb:
-          'Reuters (16 Nov) reports tighter U.S. restrictions aimed at limiting Chinese firms’ access to advanced AI chips through overseas data centers, adding a compute-supply control signal but not a surveillance deployment. Freedom House documents internet controls while satellite connectivity remains a resilience channel. ' +
-          'Imperial Control rises 93 → 94; Rebel Resistance stays 23 because no newly scaled resilience system is verified.',
+          'The UK Home Office page lists Manchester 25–26 Nov facial-recognition deployments as future activity but was last updated 19 Nov and does not confirm they occurred. No new verified surveillance deployment or scalable resilience change was established this week. ' +
+          'Imperial Control remains 94 and Rebel Resistance 23.',
         mech: [
           'Open-weight models + permissive licenses enable independent audit and local fine-tuning',
           'Edge and on-device inference reduces dependence on centralized API gatekeepers',
@@ -144,7 +144,7 @@
         category: 'rails',
         body:
           'Dollar-denominated tokens on public ledgers provide around-the-clock settlement and remittance. ' +
-          'Issuer concentration and compliance obligations create a strong control perimeter. FinCEN’s MEXC order and the EU task force show new exchange/sanctions pressure; Chainalysis’ regional wallet/P2P measures remain mixed and retrospective, not evidence of a one-week surge.',
+          'Issuer concentration and compliance obligations create a strong control perimeter. FinCEN’s MEXC measure remains prospective until 10 Dec; the CFTC’s new staff advisory is nonbinding, and the SEC’s Molecule AG letter is fact-specific relief, not a general opening or crackdown. Chainalysis’ wallet/P2P measures remain mixed and retrospective, not evidence of a one-week surge.',
         pills: [
           { text: 'high pressure', kind: 'warn' },
           { text: 'genius act perimeter', kind: 'warn' },
@@ -156,7 +156,7 @@
         title: 'P2P Liquidity',
         category: 'rails',
         body:
-          'Peer-to-peer settlement and decentralized venues preserve alternative pathways at the margin. A 29 October regional report records sizable wallet/P2P activity in Sub-Saharan Africa but also declines in Nigerian DEX and cross-border P2P activity; the data are regional and retrospective. The new MEXC order targets a centralized exchange and does not itself demonstrate reduced self-custody or P2P capacity.',
+          'Peer-to-peer settlement and decentralized venues preserve alternative pathways at the margin. A 29 October regional report records sizable wallet/P2P activity in Sub-Saharan Africa but also declines in Nigerian DEX and cross-border P2P activity; the data are regional and retrospective. The MEXC order targets a centralized exchange and does not itself demonstrate reduced self-custody or P2P capacity.',
         pills: [
           { text: 'non-custodial', kind: 'green' },
           { text: 'thin-margin', kind: '' },
@@ -607,7 +607,7 @@
         url: 'https://www.reuters.com/world/africa/ethiopia-eritrea-amass-forces-along-border-heightening-war-fears-sources-say-2026-11-18/',
       },
       {
-        label: 'ACLED · Ethiopia conflict profile: Badme and Tigray updates through 20 Nov 2026',
+        label: 'ACLED · Ethiopia conflict profile: updated with 25–26 Nov 2026 fighting and control-shift reports',
         url: 'https://acleddata.com/country/conflict-ethiopia',
       },
       {
@@ -625,6 +625,42 @@
       {
         label: 'Reuters · U.S. rule restricts access to advanced AI chips through overseas data centers (16 Nov 2026; compute-control signal)',
         url: 'https://www.reuters.com/legal/litigation/us-issues-rule-protect-advanced-ai-chips-being-accessed-remotely-2026-11-16/',
+      },
+      {
+        label: 'UKMTO · Weekly VRA overview: 10 verified incidents, including seven in Hormuz (week ending 27 Nov 2026)',
+        url: 'https://www.ukmto.org/-/media/ukmto/products/20261127-ukmto_vra_overview_u.pdf',
+      },
+      {
+        label: 'Reuters · Reported projectile strike at Jazan refinery; separate Houthi claim about Ras Tanura (27 Nov 2026)',
+        url: 'https://www.reuters.com/business/energy/brent-trades-near-months-high-mideast-conflict-threatens-supply-2026-11-27/',
+      },
+      {
+        label: 'Bank of England · Financial Stability Report, November 2026 (published 26 Nov; market data through 18 Nov)',
+        url: 'https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026',
+      },
+      {
+        label: 'ECB · Financial Stability Review, November 2026 (published 27 Nov; sovereign data through 10 Nov)',
+        url: 'https://www.ecb.europa.eu/press/financial-stability-publications/fsr/html/ecb.fsr202611~e03b919d36.en.html',
+      },
+      {
+        label: 'ACLED · Ethiopia conflict profile: renewed fighting and control shifts near Badme / Gual Gemhalo (23–26 Nov 2026)',
+        url: 'https://acleddata.com/country/conflict-ethiopia',
+      },
+      {
+        label: 'ACLED · Bangladesh political-party violence at highest November level since August 2024; preliminary data through 23 Nov (26 Nov 2026)',
+        url: 'https://acleddata.com/expert-comment/how-has-hasinas-vow-return-impacted-violence-bangladesh',
+      },
+      {
+        label: 'CFTC · Staff advisory on crypto assets as financial resources for registered derivatives entities (23 Nov 2026; nonbinding)',
+        url: 'https://www.cftc.gov/csl/26-31/download',
+      },
+      {
+        label: 'SEC · Crypto Task Force: Molecule AG no-action letter (24 Nov 2026; fact-specific staff relief)',
+        url: 'https://www.sec.gov/featured-topics/crypto-task-force/cryptosec',
+      },
+      {
+        label: 'UK Home Office · Live facial recognition in immigration enforcement: Manchester dates remained listed as future deployments; occurrence not confirmed (page last updated 19 Nov 2026)',
+        url: 'https://www.gov.uk/government/collections/live-facial-recognition-in-immigration-enforcement',
       },
     ],
 
