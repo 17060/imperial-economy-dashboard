@@ -61,7 +61,7 @@ const DASHBOARD_DATA = {
     operation: 'ASHEN HEEL',
     authority: 'Lord Vader',
     clearance: 'SITH-OMEGA',
-    sector: 'Sector 001 · Earth Annex Protocol · reading current to 2026-11-30',
+    sector: 'Sector 001 · Earth Annex Protocol · reading current to 2026-12-07',
     subjugationIndex: 98,
     subjugationTier: 'CRITICAL',
   },
@@ -83,25 +83,25 @@ const DASHBOARD_DATA = {
   ],
 
   directives: [
-    'UKMTO (27 Nov): ten verified incidents in seven days, including seven in the Strait of Hormuz; Reuters reports a confirmed projectile strike on Jazan refinery and separately attributed Houthi claims about Ras Tanura.',
+    'UKMTO/JMIC (6 Dec): five tanker attacks were reported in the Gulf of Oman on 4–6 Dec; Hormuz remains severe, but no full strait closure is established.',
     'Prepare countermeasures for rerouting and black-flagged shipping around the Strait.',
-    'Press sovereign debt advantage: ECB and Bank of England (26–27 Nov) flag multi-decade high yields and refinancing burdens, while noting markets remain broadly orderly and recent data predate this week.',
-    'Exploit governance fractures: ACLED reports renewed Ethiopia–Tigray fighting and Bangladesh political-party violence at its highest November level since August 2024; the paired directional score rises two points.',
-    'Balance the crypto perimeter: CFTC staff (23 Nov) issued nonbinding guidance on crypto assets as financial resources for registered derivatives entities; SEC staff (24 Nov) granted fact-specific no-action relief. MEXC takes effect 10 Dec.',
+    'Press sovereign debt advantage: OECD (4 Dec) reports G7 10-year yields near two-decade highs and rising debt-service costs as refinancing occurs at higher rates.',
+    'Exploit governance fractures: ACLED reports renewed Ethiopia clashes and a major Bahrain unrest wave; the paired directional score rises one point on each axis.',
+    'Balance the crypto perimeter: Russia restricts certain non-resident digital-asset transactions from 1 Dec; FinCEN extends the MEXC measure effective date to 9 Jan 2027.',
     'Trace rebel digital reserves through stablecoin issuers and regulated gateways.',
-    'Track AI-assisted monitoring carefully: the UK Home Office lists 25–26 Nov Manchester facial-recognition deployments as future activity, but its 19 Nov page does not confirm they occurred; AI scores hold.',
+    'Track digital identity carefully: UK authorities may share information with registered verification services on request under safeguards; this is optional and is not a new AI-surveillance deployment.',
   ],
 
   energyChokepoints: {
     nodes: [
-      { name: 'Strait of Hormuz',     role: 'UKMTO (27 Nov): seven of ten verified regional incidents in the last seven days were in Hormuz; Reuters (27 Nov) reports tanker attacks continue. EIA Q3 flows partly recovered; impaired, not closed.', status: 'pressured' },
+      { name: 'Strait of Hormuz',     role: 'UKMTO/JMIC (6 Dec): one tanker struck in the Strait since 1 Dec; threat rated severe and no AIS-on cargo-carrying transits were tracked 3–5 Dec. No full closure is inferred.', status: 'pressured' },
       { name: 'Strait of Malacca',    role: '23.2 mb/d · largest oil flow (1H25); rising geopolitical risk',     status: 'pressured' },
       { name: 'Suez / SUMED',         role: '4.9 mb/d · ~half of 2023 levels; transits still near multi-year lows', status: 'pressured' },
-      { name: 'Bab el-Mandeb',        role: 'EIA (19 Nov): Q3 shipments fell; Houthis have separately claimed strikes on Saudi infrastructure, but no Bab el-Mandeb closure is inferred.', status: 'pressured'   },
+      { name: 'Bab el-Mandeb',        role: 'UKMTO/JMIC (6 Dec): open to commercial traffic; no confirmed shipping attacks in the reporting period, but threat remains substantial and the route volatile.', status: 'pressured'   },
       { name: 'Cape of Good Hope',    role: 'Rerouting remains established; EIA says bypass routes help but do not remove Q4 supply constraints', status: 'held'  },
     ],
     mapNodes: [
-      { id: 'n1', label: 'Hormuz · partial export recovery; attacks continue', status: 'pressured', x: 62, y: 47 },
+      { id: 'n1', label: 'Hormuz · severe threat; very low tracked transits', status: 'pressured', x: 62, y: 47 },
       { id: 'n2', label: 'Malacca · pressured',         status: 'pressured', x: 76, y: 55 },
       { id: 'n3', label: 'Suez / SUMED · pressured',    status: 'pressured', x: 54, y: 42 },
       { id: 'n4', label: 'Bab el-Mandeb · territorial contest; no closure inferred', status: 'pressured', x: 57, y: 52 },
@@ -219,10 +219,14 @@ const DASHBOARD_DATA = {
       label: 'Reuters · Reported projectile strike at Jazan refinery; separate Houthi claim about Ras Tanura (27 Nov 2026)',
       url: 'https://www.reuters.com/business/energy/brent-trades-near-months-high-mideast-conflict-threatens-supply-2026-11-27/',
     },
+    citation29: {
+      label: 'UKMTO/JMIC · Advisory 120: five tanker attacks in the Gulf of Oman; Hormuz severe and Bab el-Mandeb open (6 Dec 2026)',
+      url: 'https://www.ukmto.org/-/media/ukmto/products/jmic_advisory_update_120_final-6dec.pdf',
+    },
   },
 
   debt: [
-    { label: 'Sovereign Rollovers',   value: 100, sub: 'ECB and Bank of England (26–27 Nov): yields remain near multi-decade highs in several advanced economies; recent observations are through 10–18 Nov and markets are broadly orderly' },
+    { label: 'Sovereign Rollovers',   value: 100, sub: 'OECD (4 Dec): 10-year yields are at nearly two-decade highs in most G7 economies; refinancing at higher rates is expected to raise debt service, without a new acute crisis assessment' },
     { label: 'Projected Debt 2030',   value: 100, sub: 'IMF (Oct 2026): global public debt is expected to exceed 100% of GDP by 2030' },
     { label: 'LIC Debt Distress',     value: 78, sub: 'World Bank (5 Nov): developing-country external debt reached $9.4T in 2025; IDA-eligible countries paid a record-high 9.4% rate on new bonds' },
     { label: 'Reserve Hierarchy',     value: 100, sub: 'ECB (27 Nov): long-end yields and selected sovereign spreads are under pressure, but broad euro-area spreads remain below prior crisis levels; no acute global repricing is established' },
@@ -337,6 +341,10 @@ const DASHBOARD_DATA = {
       label: 'European Central Bank · Financial Stability Review, November 2026 (published 27 Nov; sovereign data through 10 Nov)',
       url: 'https://www.ecb.europa.eu/press/financial-stability-publications/fsr/html/ecb.fsr202611~e03b919d36.en.html',
     },
+    {
+      label: 'OECD · Economic Outlook, Volume 2026 Issue 2: G7 sovereign yields near two-decade highs and higher refinancing costs (4 Dec 2026)',
+      url: 'https://www.oecd.org/en/publications/2026/12/oecd-economic-outlook-volume-2026-issue-2_a0662bef.html',
+    },
   ],
 
   governance: {
@@ -353,7 +361,8 @@ const DASHBOARD_DATA = {
       { label: 'Albania: ACLED analyzes protest pressure; leadership change is not established (5 Nov)', status: 'OPEN' },
       { label: 'Ethiopia–Eritrea: border and diplomatic tensions worsen (CrisisWatch, Oct)', status: 'OPEN' },
       { label: 'Ethiopia–Eritrea: forces mass near Badme; renewed-war risk remains unconfirmed (ACLED / Reuters, 16–18 Nov)', status: 'OPEN' },
-      { label: 'Tigray–Badme: ACLED reports renewed clashes and shifting control at Gual Gemhalo (25–26 Nov)', status: 'AMPLIFY' },
+      { label: 'Tigray: ACLED reports TDF–ENDF clashes and drone activity in Irob / Zalambessa (1–3 Dec)', status: 'AMPLIFY' },
+      { label: 'Bahrain: ACLED reports the largest unrest wave in five years after mass sentencing (2 Dec)', status: 'AMPLIFY' },
       { label: 'Bangladesh: political-return standoff and protest violence reported (Reuters, 19–23 Nov)', status: 'AMPLIFY' },
       { label: 'Bangladesh: 40 demonstrations and 140+ riots in November; ACLED says party violence reached highest level since Aug 2024 (data through 23 Nov)', status: 'AMPLIFY' },
       { label: 'Eastern DRC: former president forms alliance with M23, raising escalation risk (ACLED, 16 Oct)', status: 'OPEN' },
@@ -362,7 +371,7 @@ const DASHBOARD_DATA = {
       { label: 'Türkiye: rights groups report 1,270 X-account blocking orders in September (12 Oct)', status: 'AMPLIFY' },
       { label: '88 Free · 48 Partly Free · 59 Not Free',      status: 'ABSORB'  },
     ],
-    dossier: 'Since the 23 November baseline, ACLED reports ENDF advances and renewed clashes in North-Western Tigray near Badme: government forces captured Waela Nihbi and Gemhalo on 25 Nov, then the ENDF and TPF took Gual Gemhalo after clashes with EDF and TDF through the night of 25 Nov. ACLED describes further advances as reported, not confirmed. In Bangladesh, preliminary ACLED data through 23 Nov show 40 Awami League demonstrations, more than 140 riots, and at least 11 deaths in political-party violence; the organization says November violence had reached its highest level since August 2024. These are localized escalation and fragmentation signals, not a claim that national outcomes are resolved. The paired directional adjustment is Governance Control 79 → 81 and Rebel Resistance 69 → 71.',
+    dossier: 'Since the 30 November baseline, ACLED reports TDF–ENDF clashes in Irob on 3 Dec, drone activity and renewed TDF movements in Tigray on 1 Dec, and ongoing tension near Zalambessa. Its 2 Dec Middle East monitor describes mass unrest in Bahrain as the country’s largest wave in five years following the sentencing of Shiite clerics and scholars. These are localized conflict and contested-authority signals, not settled national outcomes. The cautious paired directional adjustment is Governance Control 81 → 82 and Rebel Resistance 71 → 72.',
     citation: {
       label: 'Freedom House · Freedom in the World 2026 (March 2026)',
       url: 'https://freedomhouse.org/report/freedom-world/2026/growing-shadow-autocracy',
@@ -467,6 +476,14 @@ const DASHBOARD_DATA = {
       label: 'ACLED · Bangladesh political-party violence at highest November level since August 2024; preliminary data through 23 Nov (26 Nov 2026)',
       url: 'https://acleddata.com/expert-comment/how-has-hasinas-vow-return-impacted-violence-bangladesh',
     },
+    citation27: {
+      label: 'ACLED · Ethiopia conflict profile: renewed TDF–ENDF clashes and drone activity in Irob / Zalambessa (1–3 Dec 2026)',
+      url: 'https://acleddata.com/country/conflict-ethiopia',
+    },
+    citation28: {
+      label: 'ACLED · Middle East Conflict Monitor: Bahrain unrest after mass sentencing (2 Dec 2026)',
+      url: 'https://acleddata.com/monitor/middle-east-conflict-monitor',
+    },
   },
 
   aiSurveillance: {
@@ -499,7 +516,8 @@ const DASHBOARD_DATA = {
       '[AI-IDENTITY-PLAN] HRF (30 Oct): Vietnam plans broader AI integration of VNeID and public/private data sources; planned integration is not a completed deployment',
       '[AI-CAMERA-NET] HRF (30 Oct): Belarus reports 60,000 cameras feed AI for traffic-violation detection; political use of this AI system is not established',
       '[CHIP-EXPORT] Reuters (16 Nov): U.S. tightens restrictions aimed at limiting Chinese firms’ access to advanced U.S. AI chips through overseas data centers; a compute-access control, not a surveillance deployment',
-      '[LFR-SCHEDULE] UK Home Office (page accessed 30 Nov): Manchester 25–26 Nov facial-recognition entries were labeled future deployments on a page last updated 19 Nov; occurrence is not confirmed',
+      '[LFR-SCHEDULE] UK Home Office (page accessed 7 Dec): Manchester 25–26 Nov facial-recognition entries remain unconfirmed as completed deployments; page last updated 19 Nov',
+      '[DIGITAL-IDENTITY] UK OfDIA (4 Dec): Section 45 now permits safeguarded information-sharing with registered DVS providers for identity/eligibility checks requested by an individual; digital verification remains optional',
       '[ELECTION-AI] Nigeria INEC formed an AI unit for election safeguards; human oversight is emphasized, so this is not scored as coercive surveillance',
       '[OPEN-SOURCE] Stanford HAI 2026 AI Index: 5.6M GitHub AI projects; Hugging Face uploads tripled since 2023, a counterweight to provider concentration',
     ],
@@ -511,7 +529,7 @@ const DASHBOARD_DATA = {
       { label: 'AI regulatory trust · only 31% trust US to regulate', value: 31 },
       { label: 'Model transparency · FMTI average score',             value: 40 },
       { label: 'EU AI Act transparency enforcement · effective 2 Aug 2026', value: 63 },
-      { label: 'Digital identity / biometric readiness · UK sector + VA pilot', value: 72 },
+      { label: 'Digital identity readiness · optional UK DVS data sharing under safeguards', value: 73 },
       { label: 'AI-linked camera network · Belarus traffic-detection use (reported)', value: 61 },
       { label: 'Age-assurance / digital-ID gates · 10 of 38 countries', value: 26 },
     ],
@@ -639,10 +657,11 @@ const DASHBOARD_DATA = {
   },
 
   crypto: {
-    dossier: 'Crypto remains dual-use. FinCEN’s MEXC order was published in the Federal Register on 10 November and is effective 10 December 2026, prohibiting covered financial institutions from transmittals of funds to or from MEXC Global; its findings are agency findings, not court-adjudicated findings. The CFTC’s 23 November advisory offers nonbinding staff views on registered derivatives entities’ treatment of certain crypto assets as financial resources, subject to haircuts and liquidity safeguards. On 24 November, SEC staff issued fact-specific no-action relief to Molecule AG; it does not change the general crypto perimeter. Chainalysis’ 2026 adoption report covers July 2025–June 2026, not a new one-week change. Imperial Control remains capped at 100 and Rebel Resistance stays 40: no broad change in self-custody/P2P capacity or settlement-perimeter scope is established.',
+    dossier: 'Crypto remains dual-use. From 1 Dec, the Bank of Russia suspended certain purchases through Russian intermediaries and transfers abroad by non-residents from designated “unfriendly” countries for six months, with a wage-linked exception for workers in Russia. FinCEN extended the effective date of its MEXC transmittal order by 30 days, to 9 Jan 2027. These moves are jurisdiction- and channel-specific; they do not establish a broad shift in self-custody, P2P, or decentralized settlement capacity. Imperial Control remains at its composite ceiling of 100 and Rebel Resistance stays 40.',
     nodes: [
       { name: 'Stablecoin perimeter',     role: 'OCC final payment-stablecoin rule (21 Oct; effective 18 Jan 2027) and ESMA (8 Oct) clarify issuer, custody, and service boundaries', status: 'severed' },
-      { name: 'Exchange / sanctions perimeter', role: 'FinCEN’s MEXC order was published 10 Nov and takes effect 10 Dec, prohibiting covered institutions from transmittals to/from MEXC; its stated transaction findings remain agency findings, not court-adjudicated findings.', status: 'severed' },
+      { name: 'Exchange / sanctions perimeter', role: 'FinCEN extended the effective date of its MEXC transmittal order by 30 days, to 9 Jan 2027; the measure remains venue- and channel-specific.', status: 'severed' },
+      { name: 'Russia · non-resident perimeter', role: 'Bank of Russia restrictions effective 1 Dec for six months cover certain purchases and foreign transfers by non-residents from “unfriendly” countries; wage-linked exception applies to workers in Russia.', status: 'pressured' },
       { name: 'CLARITY Act market structure', role: 'Cleared Senate Banking Cttee 15–9 (14 May 2026); U.S. market-structure perimeter remains in legislative motion', status: 'pressured' },
       { name: 'CFTC / SEC rulemaking',     role: 'CFTC staff advisory (23 Nov) offers nonbinding guidance on certain crypto assets as financial resources; SEC staff issued fact-specific no-action relief to Molecule AG (24 Nov), not a broad exemption', status: 'pressured' },
       { name: 'Federal / state jurisdiction', role: 'CFTC sued Louisiana and Arkansas on 13 Nov after state actions targeted CFTC-regulated event-contract venues; federal preemption claims are disputed and unresolved', status: 'pressured' },
@@ -653,7 +672,7 @@ const DASHBOARD_DATA = {
       { name: 'Jurisdictional arbitrage', role: 'UAE ADGM · Switzerland · Singapore · El Salvador',           status: 'open'      },
     ],
     gauges: [
-      { label: 'Sanctions Perimeter',      value: 100, sub: 'Control remains at the composite ceiling. FinCEN’s Federal Register order prohibits covered institutions from transmittals to/from MEXC beginning 10 Dec; the new CFTC advisory is nonbinding guidance, not an enforcement action.' },
+      { label: 'Sanctions Perimeter',      value: 100, sub: 'Control remains at the composite ceiling. Russia’s 1 Dec restrictions are scoped to specified non-residents and channels; FinCEN delayed the MEXC order’s effective date to 9 Jan 2027.' },
       { label: 'Stablecoin Concentration', value: 99, sub: 'ESMA’s MiCA controls and FinCEN’s A7 alert underscore issuer, redemption, and regulated-service chokepoints around stablecoin settlement' },
       { label: 'Regulatory Clarity',       value: 90, sub: 'SEC staff’s 24 Nov no-action relief is fact-specific; the CFTC’s 23 Nov crypto advisory is nonbinding, and Louisiana/Arkansas venue suits remain unresolved jurisdiction disputes, not a settled national framework' },
       { label: 'Self-Custody Surface',     value: 61, sub: 'Chainalysis regional data (29 Oct; Jul 2025–Jun 2026) document wallet/P2P activity alongside declines in Nigerian DEX/P2P use; evidence is mixed and retrospective, not a one-week surge' },
@@ -809,7 +828,7 @@ const DASHBOARD_DATA = {
         url: 'https://www.fincen.gov/news/news-releases/operation-economic-outcast-severs-mexc-globals-access-us-financial-system',
       },
       {
-        label: 'FinCEN · Original MEXC order text (6 Nov; subsequently published in the Federal Register on 10 Nov, effective 10 Dec)',
+        label: 'FinCEN · Original MEXC order text (6 Nov; published 10 Nov; original 10 Dec effective date later extended to 9 Jan 2027)',
         url: 'https://www.fincen.gov/system/files/2026-11/MEXC-Section-9714.pdf',
       },
       {
@@ -817,7 +836,7 @@ const DASHBOARD_DATA = {
         url: 'https://finance.ec.europa.eu/news/statement-commissioner-albuquerque-outcomes-tenth-meeting-high-level-meeting-sanctions-2026-11-06_en',
       },
       {
-        label: 'Federal Register · FinCEN MEXC special measure, published 10 Nov; effective 10 Dec 2026',
+        label: 'Federal Register · FinCEN MEXC measure (published 10 Nov; original 10 Dec effective date later extended to 9 Jan 2027)',
         url: 'https://www.federalregister.gov/documents/2026/11/10/2026-22962/imposition-of-special-measure-prohibiting-the-transmittal-of-funds-involving-mexc-global',
       },
       {
@@ -840,6 +859,14 @@ const DASHBOARD_DATA = {
         label: 'SEC · Crypto Task Force: Molecule AG no-action letter (24 Nov 2026; fact-specific staff relief)',
         url: 'https://www.sec.gov/featured-topics/crypto-task-force/cryptosec',
       },
+      {
+        label: 'Bank of Russia · Six-month restrictions on certain digital-asset transactions by non-residents from “unfriendly” countries (effective 1 Dec 2026)',
+        url: 'https://cbr.ru/eng/press/event/?id=33034',
+      },
+      {
+        label: 'FinCEN · MEXC order effective date extended by 30 days to 9 Jan 2027 (4 Dec 2026)',
+        url: 'https://www.fincen.gov/news/news-releases/fincen-extends-effective-date-order-prohibiting-certain-transmittals-funds-involving-mexc-global',
+      },
     ],
   },
 
@@ -848,7 +875,7 @@ const DASHBOARD_DATA = {
       id: 'energy',
       name: 'Energy',
       score: 12,
-      blurb: 'UKMTO (27 Nov) verified ten regional incidents in seven days, seven in Hormuz; it cautions that additional incidents may be unverified or incomplete. Reuters (27 Nov) reports a Saudi-confirmed strike at Jazan and distinguishes separate Houthi claims about Ras Tanura. Chokepoints remain pressured, not closed; scores hold at Imperial Control 100 · Rebel Resistance 12.',
+      blurb: 'UKMTO/JMIC (6 Dec) reports five tanker attacks in the Gulf of Oman on 4–6 Dec and one tanker struck in Hormuz since 1 Dec; it rates Hormuz severe. Bab el-Mandeb remains open to commercial traffic with a substantial threat rating. The evidence indicates extreme pressure, not a full closure; scores hold at Imperial Control 100 · Rebel Resistance 12.',
       citations: [
         { label: 'IEA · Oil Market Report November 2026 (13 Nov)', url: 'https://www.iea.org/reports/oil-market-report-november-2026' },
         { label: 'U.S. EIA · Middle East chokepoint flows rose 19% in Q3; Bab el-Mandeb shipments fell (19 Nov)', url: 'https://www.eia.gov/todayinenergy/detail.php?id=68485' },
@@ -861,6 +888,7 @@ const DASHBOARD_DATA = {
         { label: 'IEA · Global Gas Security Review 2026 (Hormuz LNG vessel crossings)', url: 'https://www.iea.org/files/42bb838f-d20d-4815-8554-32146033967d/GlobalGasSecurityReview2026.pdf' },
         { label: 'UKMTO · Weekly VRA overview: 10 verified incidents, including seven in Hormuz (week ending 27 Nov 2026)', url: 'https://www.ukmto.org/-/media/ukmto/products/20261127-ukmto_vra_overview_u.pdf' },
         { label: 'Reuters · Reported projectile strike at Jazan refinery; separate Houthi claim about Ras Tanura (27 Nov 2026)', url: 'https://www.reuters.com/business/energy/brent-trades-near-months-high-mideast-conflict-threatens-supply-2026-11-27/' },
+        { label: 'UKMTO/JMIC · Advisory 120: Gulf of Oman tanker attacks; Hormuz severe and Bab el-Mandeb open (6 Dec 2026)', url: 'https://www.ukmto.org/-/media/ukmto/products/jmic_advisory_update_120_final-6dec.pdf' },
       ],
       mech: [
         'Cape of Good Hope reroute institutionalized; pipeline diversions (Yanbu, Fujairah, Ceyhan) reduce but do not replace Gulf flows',
@@ -872,7 +900,7 @@ const DASHBOARD_DATA = {
       id: 'debt',
       name: 'Debt',
       score: 26,
-      blurb: 'The Bank of England (26 Nov) and ECB (27 Nov) report yields near multi-decade highs in some markets and refinancing vulnerability, while describing broad market functioning as orderly; their latest market observations are through 10–18 Nov. This reinforces pressure but not a new broad repricing event. Imperial Control 89 · Rebel Resistance 26, held.',
+      blurb: 'OECD’s 4 Dec Economic Outlook says 10-year yields are at nearly two-decade highs in most G7 economies and refinancing at higher rates will raise debt service. It describes significant pressure, not a new acute crisis. Imperial Control rises 89 → 90; Rebel Resistance holds at 26.',
       citations: [
         { label: 'World Bank · International Debt Report 2026 (5 Nov; pre-prior-run baseline)', url: 'https://www.worldbank.org/en/news/press-release/2026/11/05/developing-countries-external-debt-surges-to-record-9-4-trillion' },
         { label: 'IMF · U.S. 2026 Article IV consultation (23 Nov 2026; fiscal risks and debt maturity)', url: 'https://www.imf.org/-/media/files/publications/cr/2026/english/1usaea2026001.pdf' },
@@ -883,6 +911,7 @@ const DASHBOARD_DATA = {
         { label: 'IMF · Divide and Indebt (6 Nov; pre-prior-run paper on geoeconomic fragmentation and public debt)', url: 'https://elibrary.imf.org/view/journals/001/2026/239/001.2026.issue-239-en.xml' },
         { label: 'Bank of England · Financial Stability Report, November 2026 (published 26 Nov; market data through 18 Nov)', url: 'https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026' },
         { label: 'ECB · Financial Stability Review, November 2026 (published 27 Nov; sovereign data through 10 Nov)', url: 'https://www.ecb.europa.eu/press/financial-stability-publications/fsr/html/ecb.fsr202611~e03b919d36.en.html' },
+        { label: 'OECD · Economic Outlook, Volume 2026 Issue 2: high G7 yields and refinancing costs (4 Dec 2026)', url: 'https://www.oecd.org/en/publications/2026/12/oecd-economic-outlook-volume-2026-issue-2_a0662bef.html' },
       ],
       mech: [
         'G20 Common Framework restructuring and IMF/Paris Club processes preserve some sovereign optionality',
@@ -893,8 +922,8 @@ const DASHBOARD_DATA = {
     {
       id: 'governance',
       name: 'Governance',
-      score: 71,
-      blurb: 'ACLED (25–26 Nov) reports renewed clashes and changing control around Badme / Gual Gemhalo in North-Western Tigray. Its Bangladesh update reports 40 Awami League demonstrations and 140+ riots through 23 Nov, with November party violence at its highest level since August 2024. These are localized escalation and fragmentation signals, not settled national outcomes. Governance Control 79 → 81 and Rebel Resistance 69 → 71.',
+      score: 72,
+      blurb: 'ACLED reports TDF–ENDF clashes and drone activity in Irob / Zalambessa on 1–3 Dec, and describes Bahrain’s unrest following mass sentencing as its largest wave in five years (2 Dec). These are localized conflict and contested-authority signals, not settled national outcomes. Governance Control 81 → 82 and Rebel Resistance 71 → 72.',
       citations: [
         { label: 'Reuters · Ethiopia–Eritrea forces mass near Badme (18 Nov 2026; attributed reporting)', url: 'https://www.reuters.com/world/africa/ethiopia-eritrea-amass-forces-along-border-heightening-war-fears-sources-say-2026-11-18/' },
         { label: 'ACLED · Ethiopia conflict profile: updated with 25–26 Nov 2026 fighting and control-shift reports', url: 'https://acleddata.com/country/conflict-ethiopia' },
@@ -909,6 +938,8 @@ const DASHBOARD_DATA = {
         { label: 'ACLED · Myanmar–Thailand spillover analysis (5 Nov 2026; 29 Oct shelling and further-risk assessment)', url: 'https://acleddata.com/expert-comment/will-violent-spillover-myanmar-thailand-escalate' },
         { label: 'Reuters · Yemen government withdrawal near Bab el-Mandeb (15 Nov 2026)', url: 'https://www.reuters.com/world/middle-east/yemen-government-forces-withdraw-area-near-bab-el-mandeb-strait-houthis-control-2026-11-15/' },
         { label: 'ACLED · Daily data on strikes across the Middle East (13 Nov 2026; attribution caveats)', url: 'https://acleddata.com/current-crises/daily-data-strikes-across-middle-east' },
+        { label: 'ACLED · Ethiopia conflict profile: renewed TDF–ENDF clashes and drone activity (1–3 Dec 2026)', url: 'https://acleddata.com/country/conflict-ethiopia' },
+        { label: 'ACLED · Middle East Conflict Monitor: Bahrain unrest after mass sentencing (2 Dec 2026)', url: 'https://acleddata.com/monitor/middle-east-conflict-monitor' },
       ],
       mech: [
         'Federalism and subnational authority diffuse compliance burdens across thousands of units',
@@ -920,7 +951,7 @@ const DASHBOARD_DATA = {
       id: 'crypto',
       name: 'Crypto',
       score: 40,
-      blurb: 'CFTC staff guidance (23 Nov) is nonbinding and addresses crypto assets as financial resources for registered derivatives entities; SEC staff relief (24 Nov) is fact-specific to Molecule AG. FinCEN’s MEXC measure takes effect 10 Dec. No broad change in sanctions/stablecoin perimeter or self-custody/P2P capacity is established. Imperial Control 100 · Rebel Resistance 40, held.',
+      blurb: 'Bank of Russia restrictions on specified non-residents took effect 1 Dec; FinCEN extended the effective date of its MEXC transmittal order to 9 Jan 2027. Both are scoped perimeter actions. No broad change in stablecoin/exchange control reach or self-custody/P2P capacity is established. Imperial Control 100 · Rebel Resistance 40, held.',
       citations: [
         { label: 'SEC · FAQs on limited conditional innovation exemption for tokenized NMS-stock venues (20 Oct 2026)', url: 'https://www.sec.gov/featured-topics/crypto-task-force/cryptosec' },
         { label: 'U.S. DOJ · Crypto-investment fraud prosecution (23 Oct 2026; allegations only)', url: 'https://www.justice.gov/usao-cdca/pr/chinese-national-extradited-alleged-role-multimillion-dollar-cryptocurrency-scam' },
@@ -930,13 +961,15 @@ const DASHBOARD_DATA = {
         { label: 'Chainalysis · Sub-Saharan Africa crypto adoption report (29 Oct; Jul 2025–Jun 2026 data)', url: 'https://www.chainalysis.com/blog/sub-saharan-africa-crypto-adoption-2026/' },
         { label: 'OCC · Final permitted payment stablecoin issuer rule (21 Oct; effective 18 Jan 2027)', url: 'https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-92.html' },
         { label: 'FinCEN · MEXC order under Operation Economic Outcast (6 Nov; agency findings, not a court ruling)', url: 'https://www.fincen.gov/news/news-releases/operation-economic-outcast-severs-mexc-globals-access-us-financial-system' },
-        { label: 'Federal Register · MEXC special measure published 10 Nov; effective 10 Dec', url: 'https://www.federalregister.gov/documents/2026/11/10/2026-22962/imposition-of-special-measure-prohibiting-the-transmittal-of-funds-involving-mexc-global' },
+        { label: 'Federal Register · MEXC measure published 10 Nov; original 10 Dec effective date later extended to 9 Jan 2027', url: 'https://www.federalregister.gov/documents/2026/11/10/2026-22962/imposition-of-special-measure-prohibiting-the-transmittal-of-funds-involving-mexc-global' },
         { label: 'European Commission · EU Crypto Sanctions Task Force (6 Nov 2026)', url: 'https://finance.ec.europa.eu/news/statement-commissioner-albuquerque-outcomes-tenth-meeting-high-level-meeting-sanctions-2026-11-06_en' },
         { label: 'CFTC · Louisiana event-contract jurisdiction lawsuit (13 Nov 2026)', url: 'https://www.cftc.gov/PressRoom/PressReleases/9326-26' },
         { label: 'CFTC · Arkansas prediction-market jurisdiction lawsuit (13 Nov 2026)', url: 'https://www.cftc.gov/PressRoom/PressReleases/9325-26' },
         { label: 'SEC · Eight entities allegedly used fake crypto platforms to defraud investors of more than $37M (19 Nov; complaint, not adjudication)', url: 'https://www.sec.gov/newsroom/press-releases/2026-115-sec-eight-entities-used-fake-crypto-asset-trading-platforms-steal-more-37-million-us-investors' },
         { label: 'CFTC · Staff advisory on crypto assets as financial resources for registered derivatives entities (23 Nov 2026; nonbinding)', url: 'https://www.cftc.gov/csl/26-31/download' },
         { label: 'SEC · Crypto Task Force: Molecule AG no-action letter (24 Nov 2026; fact-specific staff relief)', url: 'https://www.sec.gov/featured-topics/crypto-task-force/cryptosec' },
+        { label: 'Bank of Russia · Non-resident digital-asset transaction restrictions (effective 1 Dec 2026)', url: 'https://cbr.ru/eng/press/event/?id=33034' },
+        { label: 'FinCEN · MEXC order effective date extended to 9 Jan 2027 (4 Dec 2026)', url: 'https://www.fincen.gov/news/news-releases/fincen-extends-effective-date-order-prohibiting-certain-transmittals-funds-involving-mexc-global' },
       ],
       mech: [
         'Hardware self-custody and multisig reduce custodial seizure surface',
@@ -948,7 +981,7 @@ const DASHBOARD_DATA = {
       id: 'ai',
       name: 'AI',
       score: 23,
-      blurb: 'The UK Home Office page lists Manchester 25–26 Nov facial-recognition deployments as future activity, but the page was last updated 19 Nov and does not confirm they occurred. New verified surveillance deployment or scalable new resilience was not established this week; AI Control holds at 94 and Rebel Resistance at 23.',
+      blurb: 'UK authorities may now share information with registered digital-verification providers for identity or eligibility checks at an individual’s request, subject to safeguards; digital verification remains optional. This adds modest digital-identity infrastructure readiness, not a new AI-surveillance deployment. AI / digital Control rises 94 → 95; Rebel Resistance holds at 23.',
       citations: [
         { label: 'Reuters · U.S. rule restricts access to advanced AI chips through overseas data centers (16 Nov 2026; compute-control signal)', url: 'https://www.reuters.com/legal/litigation/us-issues-rule-protect-advanced-ai-chips-being-accessed-remotely-2026-11-16/' },
         { label: 'Freedom House · Freedom on the Net 2026 full report (published 22 Oct; coverage Jun 2025–May 2026)', url: 'https://freedomhouse.org/report/freedom-net/2026/seismic-shifts-global-internet' },
@@ -963,6 +996,7 @@ const DASHBOARD_DATA = {
         { label: 'Freedom House · Satellite technology and internet shutdown resilience (12 Nov 2026)', url: 'https://freedomhouse.org/article/defeating-authoritarian-digital-blackouts-countering-internet-shutdowns-through-satellite' },
         { label: 'Reuters · Lawsuit over alleged AI facial-recognition-only arrest proceeds (10 Nov 2026; historic arrest)', url: 'https://www.reuters.com/legal/government/man-wrongly-jailed-after-ai-mismatch-can-pursue-lawsuit-now-2026-11-10/' },
         { label: 'UK Home Office · Live facial recognition in immigration enforcement: Manchester dates remained listed as future deployments; occurrence not confirmed (page last updated 19 Nov 2026)', url: 'https://www.gov.uk/government/collections/live-facial-recognition-in-immigration-enforcement' },
+        { label: 'UK Office for Digital Identities · Public authorities may share information with registered DVS providers under safeguards (4 Dec 2026; optional service)', url: 'https://enablingdigitalidentity.blog.gov.uk/2026/12/04/public-authorities-can-now-share-information-with-registered-digital-verification-services/' },
       ],
       mech: [
         'Open-weights models and permissive licenses enable independent audit and local fine-tuning',
@@ -975,6 +1009,13 @@ const DASHBOARD_DATA = {
   /* Free-text scratchpad for the weekly updater. Not rendered.
      Append a dated entry per cycle with rationale / citations. */
   sources: [
+    '2026-12-07 — Weekly metric refresh (current to 2026-12-07):',
+    '  Biggest movement: Governance (Imperial Control 81 → 82; Rebel Resistance 71 → 72; +1 on each score, +2 combined). ACLED reports renewed TDF–ENDF clashes and drone activity in Ethiopia on 1–3 Dec and describes Bahrain’s unrest following mass sentencing as the country’s largest wave in five years (2 Dec). The paired move reflects contested authority and fragmentation, not a settled national outcome. Sources: https://acleddata.com/country/conflict-ethiopia ; https://acleddata.com/monitor/middle-east-conflict-monitor',
+    '  Energy (Imperial Control 100 / Rebel Resistance 12 — held): UKMTO/JMIC Advisory 120 (6 Dec) lists five tanker attacks in the Gulf of Oman on 4–6 Dec and one tanker struck in Hormuz since 1 Dec; Hormuz threat is rated severe and tracked cargo transits were extremely low. Bab el-Mandeb remains open, with substantial threat and volatility. Iranian mine claims were not confirmed by authorities; no full closure is inferred. Source: https://www.ukmto.org/-/media/ukmto/products/jmic_advisory_update_120_final-6dec.pdf',
+    '  Debt (Imperial Control 89 → 90 / Rebel Resistance 26 — held): OECD’s 4 Dec Outlook says 10-year yields are near two-decade highs in most G7 economies, with higher refinancing rates expected to lift debt-service costs. It reports significant fiscal pressure, not a new acute crisis. Source: https://www.oecd.org/en/publications/2026/12/oecd-economic-outlook-volume-2026-issue-2_a0662bef.html',
+    '  Crypto (Imperial Control 100 / Rebel Resistance 40 — held): Bank of Russia restrictions effective 1 Dec apply to specified non-residents and channels, with a wage-linked exception; FinCEN extended the effective date of its MEXC transmittal order by 30 days to 9 Jan 2027. These jurisdiction-specific actions do not establish a broad new change in decentralized capacity. Sources: https://cbr.ru/eng/press/event/?id=33034 ; https://www.fincen.gov/news/news-releases/fincen-extends-effective-date-order-prohibiting-certain-transmittals-funds-involving-mexc-global',
+    '  AI / digital control (Imperial Control 94 → 95 / Rebel Resistance 23 — held): UK Section 45 permits safeguarded public-authority data sharing with registered Digital Verification Services for identity/eligibility checks requested by an individual. Digital verification remains optional; this is a modest readiness change, not a new surveillance deployment. Source: https://enablingdigitalidentity.blog.gov.uk/2026/12/04/public-authorities-can-now-share-information-with-registered-digital-verification-services/',
+    '',
     '2026-11-30 — Weekly metric refresh (current to 2026-11-30):',
     '  Biggest movement: Governance (Imperial Control 79 → 81; Rebel Resistance 69 → 71; +2 on each score). ACLED reports renewed clashes and control shifts near Badme / Gual Gemhalo on 25–26 Nov; its Bangladesh preliminary data through 23 Nov records 40 Awami League demonstrations and 140+ riots, with November political-party violence at its highest level since Aug 2024. Treat as localized escalation and fragmentation, not settled national outcomes. Sources: https://acleddata.com/country/conflict-ethiopia ; https://acleddata.com/expert-comment/how-has-hasinas-vow-return-impacted-violence-bangladesh',
     '  Energy (Imperial Control 100 / Rebel Resistance 12 — held): UKMTO’s 27 Nov weekly overview records 10 verified incidents in the last seven days, seven in Hormuz, while warning that additional reports may be unverified or incomplete. Reuters (27 Nov) reports a Jazan strike attributed to the Saudi Energy Ministry and separately distinguishes Houthi claims about Ras Tanura. Chokepoint pressure remains at the existing ceiling; no full closure is inferred. Sources: https://www.ukmto.org/-/media/ukmto/products/20261127-ukmto_vra_overview_u.pdf ; https://www.reuters.com/business/energy/brent-trades-near-months-high-mideast-conflict-threatens-supply-2026-11-27/',

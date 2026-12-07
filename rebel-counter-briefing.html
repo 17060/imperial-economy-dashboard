@@ -4,9 +4,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>Rebel Counter-Briefing · Imperial Economy Dashboard</title>
-  <meta name="description" content="Rebel Alliance counter-briefing companion to the Imperial Economy Dashboard — decentralization resilience across energy, debt, governance, crypto, and AI / digital control, refreshed against public reporting current to 30 November 2026.">
-  <link rel="stylesheet" href="css/styles.css?v=20261130">
-  <link rel="stylesheet" href="css/rebel.css?v=20261130">
+  <meta name="description" content="Rebel Alliance counter-briefing companion to the Imperial Economy Dashboard — decentralization resilience across energy, debt, governance, crypto, and AI / digital control, refreshed against public reporting current to 7 December 2026.">
+  <link rel="stylesheet" href="css/styles.css?v=20261207">
+  <link rel="stylesheet" href="css/rebel.css?v=20261207">
 </head>
 <body class="rb">
   <header class="top">
@@ -14,12 +14,12 @@
       <div class="sigil" aria-hidden="true">✦</div>
       <div>
         REBEL COMMAND<br>
-        <span class="small" id="opSector">Coordinated Resistance · current to 30 November 2026</span>
+        <span class="small" id="opSector">Coordinated Resistance · current to 7 December 2026</span>
       </div>
     </div>
     <nav class="nav">
       <button onclick="go('resilience')">Resilience</button>
-      <button onclick="go('crypto')" title="Imperial Control 100 · Rebel Resistance 40 · current to 30 November 2026">Crypto Rails</button>
+      <button onclick="go('crypto')" title="Imperial Control 100 · Rebel Resistance 40 · current to 7 December 2026">Crypto Rails</button>
       <button onclick="go('governance')">Polycentric Defense</button>
       <button onclick="go('radar')">Radar</button>
       <button onclick="go('sources')">Sources</button>
@@ -51,7 +51,7 @@
         <div>
           <span class="tag">COUNTER · BRIEFING</span>
           <h1>Decentralized defense holds where <span>centralized control</span> <b>cannot consolidate.</b></h1>
-          <p class="small">A Rebel Alliance counter-briefing to the Imperial Economy Dashboard, anchored to public reporting current through 30 November 2026. Governance moved most: Imperial Control 79 → 81 and Rebel Resistance 69 → 71, as ACLED reports renewed clashes near Badme / Gual Gemhalo and Bangladesh political-party violence at its highest November level since August 2024. These are localized escalation and fragmentation signals, not settled national outcomes. Energy remains 100/12; Debt 89/26 and Crypto 100/40 hold. AI stays 94/23 because scheduled facial-recognition deployments were not confirmed.</p>
+          <p class="small">A Rebel Alliance counter-briefing to the Imperial Economy Dashboard, anchored to public reporting current through 7 December 2026. Governance moved most: Imperial Control 81 → 82 and Rebel Resistance 71 → 72, as ACLED reports renewed Ethiopia clashes and a major Bahrain unrest wave. These are localized conflict and contested-authority signals, not settled national outcomes. Debt Control rises 89 → 90; AI/digital Control rises 94 → 95 on optional, safeguarded identity-sharing readiness, not a new surveillance deployment. Energy remains 100/12 and Crypto 100/40 hold.</p>
           <div class="cards" id="rebelKPIs"></div>
         </div>
         <div class="orb" aria-hidden="true">
@@ -76,7 +76,7 @@
         <p class="small">Both polygons read off the same five axes. The signal-red shape is the Imperial Control reading; the amber shape is the Rebel resilience reading. Domains where the amber polygon meaningfully encroaches on the red are the structural defenses the Empire has not yet closed.</p>
         <div class="grid">
           <div class="panel rb-radar">
-            <svg id="radarSvg" viewBox="0 0 320 320" role="img" aria-label="Rebel resilience versus Imperial control across five axes, updated 30 November 2026; Crypto Resistance 40 and Control 100"></svg>
+            <svg id="radarSvg" viewBox="0 0 320 320" role="img" aria-label="Rebel resilience versus Imperial control across five axes, updated 7 December 2026; Crypto Resistance 40 and Control 100"></svg>
           </div>
           <div class="panel">
             <div class="k">Reading Notes</div>
@@ -84,7 +84,7 @@
               <span><i style="background:#ef3d42"></i>Imperial Control</span>
               <span><i style="background:#f3a52a"></i>Rebel Resilience</span>
             </div>
-            <p class="dossier" style="margin-top:14px">Largest paired movement: Governance Control 79 → 81 and Rebel Resistance 69 → 71, on ACLED reports of renewed Tigray clashes / control shifts and elevated Bangladesh political-party violence. The reporting indicates localized escalation, not a confirmed renewed war or resolved political outcome. Energy remains 100/12, Debt 89/26, Crypto 100/40, and AI 94/23. The new CFTC crypto advisory is nonbinding, the SEC no-action relief is fact-specific, and the facial-recognition dates remain unconfirmed as completed deployments.</p>
+            <p class="dossier" style="margin-top:14px">Largest paired movement: Governance Control 81 → 82 and Rebel Resistance 71 → 72, on ACLED reports of renewed Ethiopia clashes and a major Bahrain unrest wave. The reporting indicates localized conflict and contested authority, not settled national outcomes. Debt Control rises 89 → 90 on OECD refinancing evidence; AI/digital Control rises 94 → 95 on optional identity-data sharing under safeguards, not a new surveillance deployment. Energy remains 100/12, Debt Resistance 26, Crypto 100/40, and AI Resistance 23.</p>
             <p class="dossier" id="transmission" style="margin-top:14px;font-style:italic"></p>
             <div class="btns">
               <button class="btn" onclick="cycleTransmission()">Cycle Transmission</button>
@@ -95,7 +95,7 @@
 
       <section id="crypto" class="section">
         <h2>Crypto Rails as Rebel Finance</h2>
-        <p class="small">Crypto remains dual-use in the control loop. FinCEN’s MEXC special measure takes effect 10 December 2026. The CFTC’s 23 November advisory is nonbinding staff guidance on crypto assets as financial resources for registered derivatives entities; SEC staff’s 24 November no-action letter is fact-specific to Molecule AG. These do not establish a broad perimeter shift. Imperial Control 100 · Rebel Resistance 40, held because no broad change in self-custody/P2P capacity was verified.</p>
+        <p class="small">Crypto remains dual-use in the control loop. Bank of Russia restrictions effective 1 December apply to specified non-residents and channels; FinCEN extended the effective date of its MEXC order to 9 January 2027. These are scoped perimeter actions, not a broad global shift. No broad change in self-custody/P2P capacity was verified; Imperial Control 100 · Rebel Resistance 40 remain held.</p>
         <div class="rb-filter" id="cryptoFilter" role="tablist" aria-label="Crypto mechanism filters">
           <button data-filter="all" class="active">All</button>
           <button data-filter="custody">Custody</button>
@@ -103,7 +103,7 @@
           <button data-filter="juris">Jurisdictions</button>
         </div>
         <div class="rb-mech-grid" id="cryptoMechGrid"></div>
-        <p class="cite">Current crypto sources: <a href="https://www.cftc.gov/csl/26-31/download" target="_blank" rel="noopener">CFTC staff advisory on crypto assets as financial resources (23 November; nonbinding)</a> · <a href="https://www.sec.gov/featured-topics/crypto-task-force/cryptosec" target="_blank" rel="noopener">SEC Crypto Task Force · Molecule AG no-action letter (24 November; fact-specific)</a> · <a href="https://www.federalregister.gov/documents/2026/11/10/2026-22962/imposition-of-special-measure-prohibiting-the-transmittal-of-funds-involving-mexc-global" target="_blank" rel="noopener">Federal Register MEXC special measure (published 10 November; effective 10 December)</a> · <a href="https://www.sec.gov/newsroom/press-releases/2026-115-sec-eight-entities-used-fake-crypto-asset-trading-platforms-steal-more-37-million-us-investors" target="_blank" rel="noopener">SEC complaint alleging fake crypto platforms and more than $37M in losses (19 November; not adjudicated)</a> · <a href="https://finance.ec.europa.eu/news/statement-commissioner-albuquerque-outcomes-tenth-meeting-high-level-meeting-sanctions-2026-11-06_en" target="_blank" rel="noopener">European Commission Crypto Sanctions Task Force (6 November; coordination capacity)</a> · <a href="https://www.chainalysis.com/blog/2026-global-crypto-adoption-index/" target="_blank" rel="noopener">Chainalysis 2026 adoption index (retrospective wallet/P2P measurements)</a> · <a href="https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-92.html" target="_blank" rel="noopener">OCC permitted stablecoin issuer final rule (21 October; effective 18 January 2027)</a>. Historical perimeter sources: <a href="https://home.treasury.gov/news/press-releases/sb0632" target="_blank" rel="noopener">OFAC BitBank designation (17 September)</a> · <a href="https://home.treasury.gov/news/press-releases/sb0624" target="_blank" rel="noopener">OFAC Xinbi Guarantee designation (9 September)</a> · <a href="https://www.fatf-gafi.org/content/dam/fatf-gafi/reports/targeted-report-decentralised-finance-2026.pdf.coredownload.pdf" target="_blank" rel="noopener">FATF DeFi targeted report (July 2026)</a></p>
+        <p class="cite">Current crypto sources: <a href="https://cbr.ru/eng/press/event/?id=33034" target="_blank" rel="noopener">Bank of Russia restrictions on specified non-residents and channels (effective 1 December)</a> · <a href="https://www.fincen.gov/news/news-releases/fincen-extends-effective-date-order-prohibiting-certain-transmittals-funds-involving-mexc-global" target="_blank" rel="noopener">FinCEN MEXC effective date extended to 9 January 2027 (4 December)</a> · <a href="https://www.cftc.gov/csl/26-31/download" target="_blank" rel="noopener">CFTC staff advisory on crypto assets as financial resources (23 November; nonbinding)</a> · <a href="https://www.sec.gov/featured-topics/crypto-task-force/cryptosec" target="_blank" rel="noopener">SEC Crypto Task Force · Molecule AG no-action letter (24 November; fact-specific)</a> · <a href="https://www.federalregister.gov/documents/2026/11/10/2026-22962/imposition-of-special-measure-prohibiting-the-transmittal-of-funds-involving-mexc-global" target="_blank" rel="noopener">Federal Register MEXC special measure (original effective date 10 December; later extended)</a> · <a href="https://www.sec.gov/newsroom/press-releases/2026-115-sec-eight-entities-used-fake-crypto-asset-trading-platforms-steal-more-37-million-us-investors" target="_blank" rel="noopener">SEC complaint alleging fake crypto platforms and more than $37M in losses (19 November; not adjudicated)</a> · <a href="https://finance.ec.europa.eu/news/statement-commissioner-albuquerque-outcomes-tenth-meeting-high-level-meeting-sanctions-2026-11-06_en" target="_blank" rel="noopener">European Commission Crypto Sanctions Task Force (6 November; coordination capacity)</a> · <a href="https://www.chainalysis.com/blog/2026-global-crypto-adoption-index/" target="_blank" rel="noopener">Chainalysis 2026 adoption index (retrospective wallet/P2P measurements)</a> · <a href="https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-92.html" target="_blank" rel="noopener">OCC permitted stablecoin issuer final rule (21 October; effective 18 January 2027)</a>. Historical perimeter sources: <a href="https://home.treasury.gov/news/press-releases/sb0632" target="_blank" rel="noopener">OFAC BitBank designation (17 September)</a> · <a href="https://home.treasury.gov/news/press-releases/sb0624" target="_blank" rel="noopener">OFAC Xinbi Guarantee designation (9 September)</a> · <a href="https://www.fatf-gafi.org/content/dam/fatf-gafi/reports/targeted-report-decentralised-finance-2026.pdf.coredownload.pdf" target="_blank" rel="noopener">FATF DeFi targeted report (July 2026)</a></p>
       </section>
 
       <section id="governance" class="section">
@@ -124,7 +124,7 @@
 
       <section id="sources" class="section">
         <h2>Source Base</h2>
-        <p class="small">Same public reporting that anchors the main Imperial dashboard, refreshed through 30 November 2026. Each link opens the cited source.</p>
+        <p class="small">Same public reporting that anchors the main Imperial dashboard, refreshed through 7 December 2026. Each link opens the cited source.</p>
         <div class="panel">
           <ul class="rb-sources" id="sourcesList"></ul>
         </div>
@@ -133,12 +133,12 @@
       <div class="foot">
         REBEL COMMAND · COUNTER-BRIEFING · END OF TRANSMISSION
         <br>
-        Companion to the <a href="index.html" style="color:var(--rb-amber)">Imperial Economy Dashboard</a> and the <a href="control-theory-explainer.html" style="color:var(--rb-amber)">Control-Theory Annex</a>. Numbers traced to the same 2025–2026 public source base; the inversion is analytical, not operational.
+        Last refresh: 7 December 2026. Governance moved most (+1 Control / +1 Resistance); Debt Control and AI/digital Control each rose by one. Companion to the <a href="index.html" style="color:var(--rb-amber)">Imperial Economy Dashboard</a> and the <a href="control-theory-explainer.html" style="color:var(--rb-amber)">Control-Theory Annex</a>. Numbers traced to the same 2025–2026 public source base; the inversion is analytical, not operational.
       </div>
     </main>
   </div>
 
-  <script src="js/data.js?v=20261130"></script>
-  <script src="js/rebel.js?v=20261130"></script>
+  <script src="js/data.js?v=20261207"></script>
+  <script src="js/rebel.js?v=20261207"></script>
 </body>
 </html>

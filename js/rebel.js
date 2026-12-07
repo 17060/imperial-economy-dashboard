@@ -15,7 +15,7 @@
     meta: {
       callsign: 'BURNING SUN',
       cell: 'Coordinated Resistance · Sector 001',
-      transmission: 'Counter-briefing · current to 30 November 2026',
+      transmission: 'Counter-briefing · current to 7 December 2026',
       morale: 56,
       moraleTier: 'CAUTIOUS HOLD',
     },
@@ -54,8 +54,8 @@
         score: 12,
         imperial: 100,
         blurb:
-          'UKMTO (27 Nov) verified ten incidents in seven days, seven in Hormuz, while warning its tally may omit unverified or incomplete reports. Reuters (27 Nov) distinguishes a Saudi-reported Jazan refinery strike from separate Houthi claims about Ras Tanura. ' +
-          'Chokepoints remain pressured, not closed; scores remain Rebel Resistance 12 / Imperial Control 100.',
+          'UKMTO/JMIC (6 Dec) reports five tanker attacks in the Gulf of Oman on 4–6 Dec and one tanker struck in Hormuz since 1 Dec; Hormuz is rated severe. Bab el-Mandeb remains open with a substantial threat rating. ' +
+          'The routes are under extreme pressure, not fully closed; scores remain Rebel Resistance 12 / Imperial Control 100.',
         mech: [
           'Rooftop solar + behind-the-meter storage erode single-point dependence',
           'Community microgrids and regional renewables blunt pipeline coercion',
@@ -68,8 +68,8 @@
         score: 26,
         imperial: 89,
         blurb:
-          'The Bank of England (26 Nov) and ECB (27 Nov) report multi-decade yield highs in some markets and refinancing vulnerability, while describing broad functioning as orderly. Latest market observations are through 18 Nov and 10 Nov. ' +
-          'No distinct new distress event or broad repricing step-change is established; resilience remains 26 / Imperial Control 89.',
+          'OECD’s 4 Dec Economic Outlook says 10-year yields are at nearly two-decade highs in most G7 economies and refinancing at higher rates will lift debt service. It describes significant pressure, not a new acute crisis. ' +
+          'Imperial Control rises 89 → 90; resilience remains 26.',
         mech: [
           'G20 Common Framework + IMF/Paris Club preserve sovereign optionality',
           'EM local-currency debt markets push back on dollar-only architecture',
@@ -79,11 +79,11 @@
       {
         id: 'governance',
         name: 'Governance',
-        score: 71,
-        imperial: 81,
+        score: 72,
+        imperial: 82,
         blurb:
-          'ACLED (25–26 Nov) reports renewed clashes and control shifts around Badme / Gual Gemhalo in North-Western Tigray. Its Bangladesh update records 40 Awami League demonstrations and 140+ riots through 23 Nov, with November political-party violence at its highest level since August 2024. These are localized escalation and fragmentation signals, not settled national outcomes. ' +
-          'Imperial Control rises 79 → 81 and Rebel Resistance 69 → 71 on a cautious directional reading.',
+          'ACLED reports TDF–ENDF clashes and drone activity in Irob / Zalambessa on 1–3 Dec, and describes Bahrain’s unrest following mass sentencing as its largest wave in five years (2 Dec). These are localized conflict and contested-authority signals, not settled national outcomes. ' +
+          'Imperial Control rises 81 → 82 and Rebel Resistance 71 → 72 on a cautious directional reading.',
         mech: [
           'Federalism diffuses compliance burdens across thousands of subnational units',
           'Independent judiciaries, free press, civil society maintain legitimacy alternatives',
@@ -97,7 +97,7 @@
         score: 40,
         imperial: 100,
         blurb:
-          'The CFTC’s 23 Nov advisory is nonbinding staff guidance on registered derivatives entities’ treatment of certain crypto assets as financial resources; SEC staff’s 24 Nov Molecule AG no-action letter is fact-specific. FinCEN’s MEXC measure takes effect 10 Dec. ' +
+          'Bank of Russia restrictions on specified non-residents took effect 1 Dec; FinCEN extended the effective date of its MEXC transmittal order to 9 Jan 2027. These are scoped perimeter actions, not a global ban. ' +
           'Imperial Control remains at 100 and Rebel Resistance at 40 because no broad weekly change in self-custody/P2P capacity is established.',
         mech: [
           'Hardware self-custody + multisig reduce custodial seizure surface',
@@ -110,10 +110,10 @@
         id: 'ai',
         name: 'AI / Digital',
         score: 23,
-        imperial: 94,
+        imperial: 95,
         blurb:
-          'The UK Home Office page lists Manchester 25–26 Nov facial-recognition deployments as future activity but was last updated 19 Nov and does not confirm they occurred. No new verified surveillance deployment or scalable resilience change was established this week. ' +
-          'Imperial Control remains 94 and Rebel Resistance 23.',
+          'UK authorities may now share information with registered digital-verification providers for identity or eligibility checks at an individual’s request under safeguards; digital verification remains optional. This is a modest digital-identity readiness signal, not a new AI-surveillance deployment. ' +
+          'Imperial Control rises 94 → 95 and Rebel Resistance remains 23.',
         mech: [
           'Open-weight models + permissive licenses enable independent audit and local fine-tuning',
           'Edge and on-device inference reduces dependence on centralized API gatekeepers',
@@ -144,7 +144,7 @@
         category: 'rails',
         body:
           'Dollar-denominated tokens on public ledgers provide around-the-clock settlement and remittance. ' +
-          'Issuer concentration and compliance obligations create a strong control perimeter. FinCEN’s MEXC measure remains prospective until 10 Dec; the CFTC’s new staff advisory is nonbinding, and the SEC’s Molecule AG letter is fact-specific relief, not a general opening or crackdown. Chainalysis’ wallet/P2P measures remain mixed and retrospective, not evidence of a one-week surge.',
+          'Issuer concentration and compliance obligations create a strong control perimeter. FinCEN extended the MEXC measure’s effective date to 9 Jan 2027; the CFTC’s staff advisory is nonbinding, and the SEC’s Molecule AG letter is fact-specific relief, not a general opening or crackdown. Chainalysis’ wallet/P2P measures remain mixed and retrospective, not evidence of a one-week surge.',
         pills: [
           { text: 'high pressure', kind: 'warn' },
           { text: 'genius act perimeter', kind: 'warn' },
@@ -283,7 +283,7 @@
         url: 'https://www.fincen.gov/news/news-releases/operation-economic-outcast-severs-mexc-globals-access-us-financial-system',
       },
       {
-        label: 'FinCEN · Original MEXC order text (6 Nov; subsequently published in the Federal Register on 10 Nov, effective 10 Dec)',
+        label: 'FinCEN · Original MEXC order text (6 Nov; published 10 Nov; original 10 Dec effective date later extended to 9 Jan 2027)',
         url: 'https://www.fincen.gov/system/files/2026-11/MEXC-Section-9714.pdf',
       },
       {
@@ -559,7 +559,7 @@
         url: 'https://www.worldbank.org/en/news/press-release/2026/11/05/developing-countries-external-debt-surges-to-record-9-4-trillion',
       },
       {
-        label: 'Federal Register · FinCEN MEXC order (published 10 Nov; effective 10 Dec 2026)',
+        label: 'Federal Register · FinCEN MEXC order (published 10 Nov; original 10 Dec effective date later extended to 9 Jan 2027)',
         url: 'https://www.federalregister.gov/documents/2026/11/10/2026-22962/imposition-of-special-measure-prohibiting-the-transmittal-of-funds-involving-mexc-global',
       },
       {
@@ -657,6 +657,34 @@
       {
         label: 'SEC · Crypto Task Force: Molecule AG no-action letter (24 Nov 2026; fact-specific staff relief)',
         url: 'https://www.sec.gov/featured-topics/crypto-task-force/cryptosec',
+      },
+      {
+        label: 'UKMTO/JMIC · Advisory 120: five tanker attacks in the Gulf of Oman; Hormuz severe and Bab el-Mandeb open (6 Dec 2026)',
+        url: 'https://www.ukmto.org/-/media/ukmto/products/jmic_advisory_update_120_final-6dec.pdf',
+      },
+      {
+        label: 'OECD · Economic Outlook, Volume 2026 Issue 2: G7 yields and refinancing costs (4 Dec 2026)',
+        url: 'https://www.oecd.org/en/publications/2026/12/oecd-economic-outlook-volume-2026-issue-2_a0662bef.html',
+      },
+      {
+        label: 'ACLED · Ethiopia conflict profile: renewed TDF–ENDF clashes and drone activity (1–3 Dec 2026)',
+        url: 'https://acleddata.com/country/conflict-ethiopia',
+      },
+      {
+        label: 'ACLED · Middle East Conflict Monitor: Bahrain unrest after mass sentencing (2 Dec 2026)',
+        url: 'https://acleddata.com/monitor/middle-east-conflict-monitor',
+      },
+      {
+        label: 'Bank of Russia · Digital-asset transaction restrictions for certain non-residents (effective 1 Dec 2026)',
+        url: 'https://cbr.ru/eng/press/event/?id=33034',
+      },
+      {
+        label: 'FinCEN · MEXC order effective date extended to 9 Jan 2027 (4 Dec 2026)',
+        url: 'https://www.fincen.gov/news/news-releases/fincen-extends-effective-date-order-prohibiting-certain-transmittals-funds-involving-mexc-global',
+      },
+      {
+        label: 'UK Office for Digital Identities · Public authorities may share information with registered DVS providers under safeguards (4 Dec 2026)',
+        url: 'https://enablingdigitalidentity.blog.gov.uk/2026/12/04/public-authorities-can-now-share-information-with-registered-digital-verification-services/',
       },
       {
         label: 'UK Home Office · Live facial recognition in immigration enforcement: Manchester dates remained listed as future deployments; occurrence not confirmed (page last updated 19 Nov 2026)',
